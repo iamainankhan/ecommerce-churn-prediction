@@ -1,0 +1,797 @@
+{
+  "cleaning_report": {
+    "raw_rows": 5630,
+    "raw_cols": 20,
+    "duplicates_removed": 557,
+    "cleaned_rows": 5073,
+    "cleaned_cols": 20,
+    "raw_churn_rate": 0.16838365896980462,
+    "cleaned_churn_rate": 0.16577961758328405,
+    "missing_counts_before": {
+      "Tenure": 264,
+      "WarehouseToHome": 251,
+      "HourSpendOnApp": 255,
+      "OrderAmountHikeFromlastYear": 265,
+      "CouponUsed": 256,
+      "OrderCount": 258,
+      "DaySinceLastOrder": 307
+    }
+  },
+  "split_info": {
+    "train_size": 4058,
+    "test_size": 1015,
+    "train_churn_rate": 0.1658,
+    "test_churn_rate": 0.1655,
+    "total_engineered_features": 44,
+    "selected_features_count": 44,
+    "selected_feature_set_name": "All_44"
+  },
+  "eda_numerical_tests": [
+    {
+      "Feature": "Tenure",
+      "Retained_Mean": 11.495,
+      "Churned_Mean": 3.466,
+      "Retained_Median": 10.0,
+      "Churned_Median": 1.0,
+      "Pearson_Corr_with_Churn": -0.3424,
+      "MannWhitney_p": 3.802624738870137e-168
+    },
+    {
+      "Feature": "DaySinceLastOrder",
+      "Retained_Mean": 4.828,
+      "Churned_Mean": 3.329,
+      "Retained_Median": 4.0,
+      "Churned_Median": 2.0,
+      "Pearson_Corr_with_Churn": -0.1518,
+      "MannWhitney_p": 3.1864659217737416e-34
+    },
+    {
+      "Feature": "CashbackAmount",
+      "Retained_Mean": 180.798,
+      "Churned_Mean": 161.777,
+      "Retained_Median": 166.32,
+      "Churned_Median": 151.0,
+      "Pearson_Corr_with_Churn": -0.1432,
+      "MannWhitney_p": 3.9152616185986526e-29
+    },
+    {
+      "Feature": "NumberOfDeviceRegistered",
+      "Retained_Mean": 3.633,
+      "Churned_Mean": 3.956,
+      "Retained_Median": 4.0,
+      "Churned_Median": 4.0,
+      "Pearson_Corr_with_Churn": 0.1168,
+      "MannWhitney_p": 4.619929053062546e-15
+    },
+    {
+      "Feature": "SatisfactionScore",
+      "Retained_Mean": 2.966,
+      "Churned_Mean": 3.341,
+      "Retained_Median": 3.0,
+      "Churned_Median": 3.0,
+      "Pearson_Corr_with_Churn": 0.1009,
+      "MannWhitney_p": 9.98473719862813e-13
+    },
+    {
+      "Feature": "CityTier",
+      "Retained_Mean": 1.618,
+      "Churned_Mean": 1.861,
+      "Retained_Median": 1.0,
+      "Churned_Median": 1.0,
+      "Pearson_Corr_with_Churn": 0.0981,
+      "MannWhitney_p": 3.463541236654937e-12
+    },
+    {
+      "Feature": "WarehouseToHome",
+      "Retained_Mean": 15.272,
+      "Churned_Mean": 16.991,
+      "Retained_Median": 13.0,
+      "Churned_Median": 15.0,
+      "Pearson_Corr_with_Churn": 0.073,
+      "MannWhitney_p": 5.5228754393940735e-08
+    },
+    {
+      "Feature": "NumberOfAddress",
+      "Retained_Mean": 4.134,
+      "Churned_Mean": 4.496,
+      "Retained_Median": 3.0,
+      "Churned_Median": 3.0,
+      "Pearson_Corr_with_Churn": 0.0522,
+      "MannWhitney_p": 0.004911324653917583
+    },
+    {
+      "Feature": "OrderAmountHikeFromlastYear",
+      "Retained_Mean": 15.753,
+      "Churned_Mean": 15.53,
+      "Retained_Median": 15.0,
+      "Churned_Median": 14.0,
+      "Pearson_Corr_with_Churn": -0.0229,
+      "MannWhitney_p": 0.02299058799160141
+    },
+    {
+      "Feature": "OrderCount",
+      "Retained_Mean": 3.124,
+      "Churned_Mean": 2.948,
+      "Retained_Median": 2.0,
+      "Churned_Median": 2.0,
+      "Pearson_Corr_with_Churn": -0.0221,
+      "MannWhitney_p": 0.16434000432173046
+    },
+    {
+      "Feature": "HourSpendOnApp",
+      "Retained_Mean": 2.925,
+      "Churned_Mean": 2.951,
+      "Retained_Median": 3.0,
+      "Churned_Median": 3.0,
+      "Pearson_Corr_with_Churn": 0.0131,
+      "MannWhitney_p": 0.4530788286961125
+    },
+    {
+      "Feature": "CouponUsed",
+      "Retained_Mean": 1.808,
+      "Churned_Mean": 1.794,
+      "Retained_Median": 1.0,
+      "Churned_Median": 1.0,
+      "Pearson_Corr_with_Churn": -0.0027,
+      "MannWhitney_p": 0.5583891197025528
+    }
+  ],
+  "eda_categorical_tests": [
+    {
+      "Feature": "Complain",
+      "Levels": 2,
+      "Chi2": 312.28,
+      "p_value": 6.950225029226501e-70,
+      "Cramers_V": 0.2477,
+      "Highest_Churn_Group": "1",
+      "Highest_Churn_Rate": 0.3131,
+      "Lowest_Churn_Group": "0",
+      "Lowest_Churn_Rate": 0.1077
+    },
+    {
+      "Feature": "PreferredOrderCat",
+      "Levels": 5,
+      "Chi2": 229.06,
+      "p_value": 2.0986010409026778e-48,
+      "Cramers_V": 0.2107,
+      "Highest_Churn_Group": "Mobile Phone",
+      "Highest_Churn_Rate": 0.2631,
+      "Lowest_Churn_Group": "Grocery",
+      "Lowest_Churn_Rate": 0.0437
+    },
+    {
+      "Feature": "MaritalStatus",
+      "Levels": 3,
+      "Chi2": 171.68,
+      "p_value": 5.247591785893187e-38,
+      "Cramers_V": 0.1829,
+      "Highest_Churn_Group": "Single",
+      "Highest_Churn_Rate": 0.2672,
+      "Lowest_Churn_Group": "Married",
+      "Lowest_Churn_Rate": 0.113
+    },
+    {
+      "Feature": "SatisfactionScore",
+      "Levels": 5,
+      "Chi2": 56.81,
+      "p_value": 1.3580494170476375e-11,
+      "Cramers_V": 0.102,
+      "Highest_Churn_Group": "5",
+      "Highest_Churn_Rate": 0.2305,
+      "Lowest_Churn_Group": "1",
+      "Lowest_Churn_Rate": 0.1151
+    },
+    {
+      "Feature": "PreferredPaymentMode",
+      "Levels": 5,
+      "Chi2": 51.96,
+      "p_value": 1.4095638527584847e-10,
+      "Cramers_V": 0.0972,
+      "Highest_Churn_Group": "Cash on Delivery",
+      "Highest_Churn_Rate": 0.2538,
+      "Lowest_Churn_Group": "Credit Card",
+      "Lowest_Churn_Rate": 0.1416
+    },
+    {
+      "Feature": "CityTier",
+      "Levels": 3,
+      "Chi2": 48.86,
+      "p_value": 2.455486043586553e-11,
+      "Cramers_V": 0.0961,
+      "Highest_Churn_Group": "3",
+      "Highest_Churn_Rate": 0.2193,
+      "Lowest_Churn_Group": "1",
+      "Lowest_Churn_Rate": 0.1398
+    },
+    {
+      "Feature": "PreferredLoginDevice",
+      "Levels": 2,
+      "Chi2": 12.85,
+      "p_value": 0.0003376280336485827,
+      "Cramers_V": 0.0483,
+      "Highest_Churn_Group": "Computer",
+      "Highest_Churn_Rate": 0.1956,
+      "Lowest_Churn_Group": "Mobile Phone",
+      "Lowest_Churn_Rate": 0.1538
+    },
+    {
+      "Feature": "Gender",
+      "Levels": 2,
+      "Chi2": 4.13,
+      "p_value": 0.04208321396961229,
+      "Cramers_V": 0.0248,
+      "Highest_Churn_Group": "Male",
+      "Highest_Churn_Rate": 0.1746,
+      "Lowest_Churn_Group": "Female",
+      "Lowest_Churn_Rate": 0.1525
+    }
+  ],
+  "eda_missingness_tests": [
+    {
+      "Feature": "WarehouseToHome",
+      "Missing_Count": 221,
+      "Missing_Pct": 4.36,
+      "Churn_Rate_When_Missing": 0.3213,
+      "Churn_Rate_When_Present": 0.1587,
+      "Chi2_p_value": 3.7732063071347906e-10
+    },
+    {
+      "Feature": "CouponUsed",
+      "Missing_Count": 210,
+      "Missing_Pct": 4.14,
+      "Churn_Rate_When_Missing": 0.0238,
+      "Churn_Rate_When_Present": 0.1719,
+      "Chi2_p_value": 2.7656565648769293e-08
+    },
+    {
+      "Feature": "Tenure",
+      "Missing_Count": 231,
+      "Missing_Pct": 4.55,
+      "Churn_Rate_When_Missing": 0.2944,
+      "Churn_Rate_When_Present": 0.1596,
+      "Chi2_p_value": 1.2306581012151746e-07
+    },
+    {
+      "Feature": "OrderAmountHikeFromlastYear",
+      "Missing_Count": 252,
+      "Missing_Pct": 4.97,
+      "Churn_Rate_When_Missing": 0.0556,
+      "Churn_Rate_When_Present": 0.1715,
+      "Chi2_p_value": 2.1409437124620305e-06
+    },
+    {
+      "Feature": "OrderCount",
+      "Missing_Count": 243,
+      "Missing_Pct": 4.79,
+      "Churn_Rate_When_Missing": 0.0658,
+      "Churn_Rate_When_Present": 0.1708,
+      "Chi2_p_value": 2.6134131335093724e-05
+    },
+    {
+      "Feature": "HourSpendOnApp",
+      "Missing_Count": 230,
+      "Missing_Pct": 4.53,
+      "Churn_Rate_When_Missing": 0.2174,
+      "Churn_Rate_When_Present": 0.1633,
+      "Chi2_p_value": 0.03907074823405839
+    },
+    {
+      "Feature": "DaySinceLastOrder",
+      "Missing_Count": 288,
+      "Missing_Pct": 5.68,
+      "Churn_Rate_When_Missing": 0.184,
+      "Churn_Rate_When_Present": 0.1647,
+      "Chi2_p_value": 0.4378323407235981
+    }
+  ],
+  "feature_selection_ablation": [
+    {
+      "Feature_Set": "Top_15",
+      "Num_Features": 15,
+      "Model": "LogisticRegression",
+      "CV_ROC_AUC": 0.883,
+      "CV_F1": 0.5778
+    },
+    {
+      "Feature_Set": "Top_15",
+      "Num_Features": 15,
+      "Model": "LightGBM",
+      "CV_ROC_AUC": 0.9591,
+      "CV_F1": 0.831
+    },
+    {
+      "Feature_Set": "Top_22",
+      "Num_Features": 22,
+      "Model": "LogisticRegression",
+      "CV_ROC_AUC": 0.9037,
+      "CV_F1": 0.6206
+    },
+    {
+      "Feature_Set": "Top_22",
+      "Num_Features": 22,
+      "Model": "LightGBM",
+      "CV_ROC_AUC": 0.9777,
+      "CV_F1": 0.8777
+    },
+    {
+      "Feature_Set": "Top_28",
+      "Num_Features": 28,
+      "Model": "LogisticRegression",
+      "CV_ROC_AUC": 0.905,
+      "CV_F1": 0.6205
+    },
+    {
+      "Feature_Set": "Top_28",
+      "Num_Features": 28,
+      "Model": "LightGBM",
+      "CV_ROC_AUC": 0.9808,
+      "CV_F1": 0.8835
+    },
+    {
+      "Feature_Set": "All_44",
+      "Num_Features": 44,
+      "Model": "LogisticRegression",
+      "CV_ROC_AUC": 0.9044,
+      "CV_F1": 0.6108
+    },
+    {
+      "Feature_Set": "All_44",
+      "Num_Features": 44,
+      "Model": "LightGBM",
+      "CV_ROC_AUC": 0.9839,
+      "CV_F1": 0.8778
+    }
+  ],
+  "imbalance_comparison": [
+    {
+      "Model": "LogisticRegression",
+      "Imbalance_Strategy": "None",
+      "CV_ROC_AUC": 0.9047,
+      "CV_PR_AUC": 0.7448,
+      "CV_F1": 0.6446,
+      "CV_Precision": 0.7539,
+      "CV_Recall": 0.5632
+    },
+    {
+      "Model": "LogisticRegression",
+      "Imbalance_Strategy": "Class_Weight",
+      "CV_ROC_AUC": 0.9044,
+      "CV_PR_AUC": 0.7371,
+      "CV_F1": 0.6108,
+      "CV_Precision": 0.4871,
+      "CV_Recall": 0.8188
+    },
+    {
+      "Model": "LogisticRegression",
+      "Imbalance_Strategy": "SMOTE",
+      "CV_ROC_AUC": 0.9012,
+      "CV_PR_AUC": 0.7299,
+      "CV_F1": 0.6074,
+      "CV_Precision": 0.4878,
+      "CV_Recall": 0.8054
+    },
+    {
+      "Model": "RandomForest",
+      "Imbalance_Strategy": "None",
+      "CV_ROC_AUC": 0.9764,
+      "CV_PR_AUC": 0.9172,
+      "CV_F1": 0.8256,
+      "CV_Precision": 0.8994,
+      "CV_Recall": 0.7638
+    },
+    {
+      "Model": "RandomForest",
+      "Imbalance_Strategy": "Class_Weight",
+      "CV_ROC_AUC": 0.9776,
+      "CV_PR_AUC": 0.9159,
+      "CV_F1": 0.8234,
+      "CV_Precision": 0.9032,
+      "CV_Recall": 0.7578
+    },
+    {
+      "Model": "RandomForest",
+      "Imbalance_Strategy": "SMOTE",
+      "CV_ROC_AUC": 0.975,
+      "CV_PR_AUC": 0.9059,
+      "CV_F1": 0.8249,
+      "CV_Precision": 0.8545,
+      "CV_Recall": 0.7979
+    },
+    {
+      "Model": "LightGBM",
+      "Imbalance_Strategy": "None",
+      "CV_ROC_AUC": 0.9835,
+      "CV_PR_AUC": 0.9501,
+      "CV_F1": 0.8812,
+      "CV_Precision": 0.9266,
+      "CV_Recall": 0.8411
+    },
+    {
+      "Model": "LightGBM",
+      "Imbalance_Strategy": "Class_Weight",
+      "CV_ROC_AUC": 0.9837,
+      "CV_PR_AUC": 0.951,
+      "CV_F1": 0.8819,
+      "CV_Precision": 0.8908,
+      "CV_Recall": 0.8738
+    },
+    {
+      "Model": "LightGBM",
+      "Imbalance_Strategy": "SMOTE",
+      "CV_ROC_AUC": 0.9849,
+      "CV_PR_AUC": 0.9501,
+      "CV_F1": 0.8829,
+      "CV_Precision": 0.917,
+      "CV_Recall": 0.8514
+    }
+  ],
+  "baseline_comparison": [
+    {
+      "Model": "LightGBM",
+      "CV_ROC_AUC": 0.9803,
+      "CV_F1": 0.8776,
+      "Test_Precision": 0.9029,
+      "Test_Recall": 0.9405,
+      "Test_F1": 0.9213,
+      "Test_ROC_AUC": 0.9943,
+      "Test_PR_AUC": 0.9814,
+      "Test_Accuracy": 0.9734
+    },
+    {
+      "Model": "Extra Trees",
+      "CV_ROC_AUC": 0.9862,
+      "CV_F1": 0.8516,
+      "Test_Precision": 0.9803,
+      "Test_Recall": 0.8869,
+      "Test_F1": 0.9313,
+      "Test_ROC_AUC": 0.9931,
+      "Test_PR_AUC": 0.9758,
+      "Test_Accuracy": 0.9783
+    },
+    {
+      "Model": "XGBoost",
+      "CV_ROC_AUC": 0.9747,
+      "CV_F1": 0.852,
+      "Test_Precision": 0.822,
+      "Test_Recall": 0.9345,
+      "Test_F1": 0.8747,
+      "Test_ROC_AUC": 0.9887,
+      "Test_PR_AUC": 0.9616,
+      "Test_Accuracy": 0.9557
+    },
+    {
+      "Model": "Random Forest",
+      "CV_ROC_AUC": 0.9784,
+      "CV_F1": 0.8173,
+      "Test_Precision": 0.9655,
+      "Test_Recall": 0.8333,
+      "Test_F1": 0.8946,
+      "Test_ROC_AUC": 0.9872,
+      "Test_PR_AUC": 0.9596,
+      "Test_Accuracy": 0.9675
+    },
+    {
+      "Model": "SVM (RBF)",
+      "CV_ROC_AUC": 0.9331,
+      "CV_F1": 0.7044,
+      "Test_Precision": 0.7895,
+      "Test_Recall": 0.7143,
+      "Test_F1": 0.75,
+      "Test_ROC_AUC": 0.9485,
+      "Test_PR_AUC": 0.804,
+      "Test_Accuracy": 0.9212
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV_ROC_AUC": 0.9044,
+      "CV_F1": 0.6108,
+      "Test_Precision": 0.4651,
+      "Test_Recall": 0.8333,
+      "Test_F1": 0.597,
+      "Test_ROC_AUC": 0.8892,
+      "Test_PR_AUC": 0.7078,
+      "Test_Accuracy": 0.8138
+    }
+  ],
+  "tuned_comparison": [
+    {
+      "Model": "LightGBM (Tuned)",
+      "CV_ROC_AUC": 0.9823,
+      "Optimal_Threshold": 0.355,
+      "Precision_at_0.50": 0.9231,
+      "Recall_at_0.50": 0.9286,
+      "F1_at_0.50": 0.9258,
+      "Test_Precision": 0.9023,
+      "Test_Recall": 0.9345,
+      "Test_F1": 0.9181,
+      "Test_ROC_AUC": 0.9928,
+      "Test_PR_AUC": 0.9765,
+      "Test_Accuracy": 0.9724
+    },
+    {
+      "Model": "XGBoost (Tuned)",
+      "CV_ROC_AUC": 0.9794,
+      "Optimal_Threshold": 0.475,
+      "Precision_at_0.50": 0.9494,
+      "Recall_at_0.50": 0.8929,
+      "F1_at_0.50": 0.9202,
+      "Test_Precision": 0.9434,
+      "Test_Recall": 0.8929,
+      "Test_F1": 0.9174,
+      "Test_ROC_AUC": 0.9924,
+      "Test_PR_AUC": 0.9752,
+      "Test_Accuracy": 0.9734
+    },
+    {
+      "Model": "Random Forest (Tuned)",
+      "CV_ROC_AUC": 0.9781,
+      "Optimal_Threshold": 0.375,
+      "Precision_at_0.50": 0.9655,
+      "Recall_at_0.50": 0.8333,
+      "F1_at_0.50": 0.8946,
+      "Test_Precision": 0.8793,
+      "Test_Recall": 0.9107,
+      "Test_F1": 0.8947,
+      "Test_ROC_AUC": 0.9879,
+      "Test_PR_AUC": 0.9596,
+      "Test_Accuracy": 0.9645
+    },
+    {
+      "Model": "Logistic Regression (Tuned)",
+      "CV_ROC_AUC": 0.9054,
+      "Optimal_Threshold": 0.335,
+      "Precision_at_0.50": 0.7015,
+      "Recall_at_0.50": 0.5595,
+      "F1_at_0.50": 0.6225,
+      "Test_Precision": 0.6051,
+      "Test_Recall": 0.7024,
+      "Test_F1": 0.6501,
+      "Test_ROC_AUC": 0.8892,
+      "Test_PR_AUC": 0.7201,
+      "Test_Accuracy": 0.8749
+    }
+  ],
+  "tuned_details": {
+    "Logistic Regression (Tuned)": {
+      "best_cv_roc_auc": 0.9054,
+      "best_params": {
+        "penalty": "l1",
+        "class_weight": null,
+        "C": 5.0
+      },
+      "optimal_cv_threshold": 0.335
+    },
+    "Random Forest (Tuned)": {
+      "best_cv_roc_auc": 0.9781,
+      "best_params": {
+        "n_estimators": 500,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "log2",
+        "max_depth": null,
+        "class_weight": "balanced"
+      },
+      "optimal_cv_threshold": 0.375
+    },
+    "XGBoost (Tuned)": {
+      "best_cv_roc_auc": 0.9794,
+      "best_params": {
+        "subsample": 0.85,
+        "scale_pos_weight": 1.0,
+        "reg_lambda": 1.0,
+        "reg_alpha": 0.1,
+        "n_estimators": 250,
+        "min_child_weight": 1,
+        "max_depth": 7,
+        "learning_rate": 0.1,
+        "colsample_bytree": 1.0
+      },
+      "optimal_cv_threshold": 0.475
+    },
+    "LightGBM (Tuned)": {
+      "best_cv_roc_auc": 0.9823,
+      "best_params": {
+        "subsample": 0.85,
+        "scale_pos_weight": 5.029717682020802,
+        "reg_lambda": 0.0,
+        "reg_alpha": 0.1,
+        "num_leaves": 15,
+        "n_estimators": 600,
+        "min_child_samples": 10,
+        "max_depth": -1,
+        "learning_rate": 0.1,
+        "colsample_bytree": 0.85
+      },
+      "optimal_cv_threshold": 0.355
+    }
+  },
+  "confusion_matrices": {
+    "Logistic Regression (Tuned)": [
+      [
+        770,
+        77
+      ],
+      [
+        50,
+        118
+      ]
+    ],
+    "Random Forest (Tuned)": [
+      [
+        826,
+        21
+      ],
+      [
+        15,
+        153
+      ]
+    ],
+    "XGBoost (Tuned)": [
+      [
+        838,
+        9
+      ],
+      [
+        18,
+        150
+      ]
+    ],
+    "LightGBM (Tuned)": [
+      [
+        830,
+        17
+      ],
+      [
+        11,
+        157
+      ]
+    ]
+  },
+  "best_model_name": "LightGBM (Tuned)",
+  "top_15_shap_features": [
+    {
+      "Feature": "Tenure",
+      "Mean_Abs_SHAP": 1.538254640449684
+    },
+    {
+      "Feature": "Complain",
+      "Mean_Abs_SHAP": 0.9458966190997792
+    },
+    {
+      "Feature": "OrdersPerTenureMonth",
+      "Mean_Abs_SHAP": 0.6921787212271653
+    },
+    {
+      "Feature": "AddressPerDevice",
+      "Mean_Abs_SHAP": 0.5572672985710755
+    },
+    {
+      "Feature": "MaritalStatus_Single",
+      "Mean_Abs_SHAP": 0.5354041862119482
+    },
+    {
+      "Feature": "CashbackAmount",
+      "Mean_Abs_SHAP": 0.5334907882071284
+    },
+    {
+      "Feature": "SatisfactionScore",
+      "Mean_Abs_SHAP": 0.5175013067925195
+    },
+    {
+      "Feature": "WarehouseToHome",
+      "Mean_Abs_SHAP": 0.49988714949779184
+    },
+    {
+      "Feature": "CityTier",
+      "Mean_Abs_SHAP": 0.465348840478919
+    },
+    {
+      "Feature": "PreferredOrderCat_Laptop & Accessory",
+      "Mean_Abs_SHAP": 0.43655215138462117
+    },
+    {
+      "Feature": "NumberOfAddress",
+      "Mean_Abs_SHAP": 0.4004620419088029
+    },
+    {
+      "Feature": "AppHoursPerDevice",
+      "Mean_Abs_SHAP": 0.34753117564430636
+    },
+    {
+      "Feature": "DaySinceLastOrder",
+      "Mean_Abs_SHAP": 0.34088755690432104
+    },
+    {
+      "Feature": "CashbackPerOrder",
+      "Mean_Abs_SHAP": 0.33161575085402845
+    },
+    {
+      "Feature": "RecencyToTenureRatio",
+      "Mean_Abs_SHAP": 0.29834993225959355
+    }
+  ],
+  "top_15_permutation_features": [
+    {
+      "Feature": "Tenure",
+      "Importance_Mean": 0.17952765128089804,
+      "Importance_Std": 0.012279649020410994
+    },
+    {
+      "Feature": "Complain",
+      "Importance_Mean": 0.03469294053709644,
+      "Importance_Std": 0.0030663757399484164
+    },
+    {
+      "Feature": "NumberOfAddress",
+      "Importance_Mean": 0.023708794812690955,
+      "Importance_Std": 0.0025309208346260565
+    },
+    {
+      "Feature": "WarehouseToHome",
+      "Importance_Mean": 0.01346910665092483,
+      "Importance_Std": 0.001660379287346261
+    },
+    {
+      "Feature": "NumberOfDeviceRegistered",
+      "Importance_Mean": 0.011802158880080996,
+      "Importance_Std": 0.002871753312783375
+    },
+    {
+      "Feature": "SatisfactionScore",
+      "Importance_Mean": 0.011574464496542447,
+      "Importance_Std": 0.0015532479079865239
+    },
+    {
+      "Feature": "OrderCount",
+      "Importance_Mean": 0.011488727722494001,
+      "Importance_Std": 0.002037006958858127
+    },
+    {
+      "Feature": "DaySinceLastOrder",
+      "Importance_Mean": 0.009410430839002304,
+      "Importance_Std": 0.0014138903625236458
+    },
+    {
+      "Feature": "CashbackAmount",
+      "Importance_Mean": 0.008727816195348717,
+      "Importance_Std": 0.0018556397445383497
+    },
+    {
+      "Feature": "MaritalStatus",
+      "Importance_Mean": 0.006809748692865599,
+      "Importance_Std": 0.0013783161100743655
+    },
+    {
+      "Feature": "PreferredOrderCat",
+      "Importance_Mean": 0.005837596746687697,
+      "Importance_Std": 0.001555858646634373
+    },
+    {
+      "Feature": "CityTier",
+      "Importance_Mean": 0.003171323625869116,
+      "Importance_Std": 0.0007303006214814876
+    },
+    {
+      "Feature": "HourSpendOnApp",
+      "Importance_Mean": 0.0025332171436067844,
+      "Importance_Std": 0.0008983828371155336
+    },
+    {
+      "Feature": "PreferredPaymentMode",
+      "Importance_Mean": 0.0024901145031015555,
+      "Importance_Std": 0.0008013633205494462
+    },
+    {
+      "Feature": "OrderAmountHikeFromlastYear",
+      "Importance_Mean": 0.0015488840164165,
+      "Importance_Std": 0.0012731717854024157
+    }
+  ],
+  "segment_and_lift_metrics": {
+    "top_decile_churn_rate": 1.0,
+    "top_20pct_churn_capture": 95.83,
+    "top_30pct_churn_capture": 98.21,
+    "tenure_0_1m_churn_rate": 0.513,
+    "tenure_25m_plus_churn_rate": 0.0
+  }
+}
